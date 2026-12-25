@@ -1,5 +1,11 @@
 # SnapLink — URL Shortener & Click Analytics
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-2563EB?style=flat-square)](https://snaplink-2qde.onrender.com/)
+[![GitHub CI](https://img.shields.io/badge/CI-GitHub%20Actions-047857?style=flat-square)](https://github.com/utkarshcc2/SnapLink/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-D97706?style=flat-square)](LICENSE)
+
+**Live Demo:** https://snaplink-2qde.onrender.com/ *(Render Free Tier — ~30–50s wake after idle)*
+
 A clean, fast URL shortener built with **FastAPI**, **SQLite**, **Chart.js**, and **Docker**. Supports custom aliases, link expiration, sliding-window rate limiting, QR code generation, CSV click exports, and real-time click analytics.
 
 ## Features
