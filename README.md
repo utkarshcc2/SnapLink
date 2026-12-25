@@ -8,6 +8,14 @@
 
 A clean, fast URL shortener built with **FastAPI**, **SQLite**, **Chart.js**, and **Docker**. Supports custom aliases, link expiration, sliding-window rate limiting, QR code generation, CSV click exports, and real-time click analytics.
 
+## Screenshots
+
+### Dashboard — Shorten Links, Expiry & Click Counts
+![SnapLink Dashboard](docs/screenshots/dashboard.png)
+
+### Click Analytics — Daily Chart, Devices & Top Referrers
+![SnapLink Click Analytics](docs/screenshots/analytics.png)
+
 ## Features
 
 - **Base62 Short Codes:** Generates collision-safe 6-character codes (`secrets.choice`) with `sqlite3.IntegrityError` retry handling.
