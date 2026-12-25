@@ -21,9 +21,9 @@ A clean, fast URL shortener built with **FastAPI**, **SQLite**, **Chart.js**, an
 
 ```mermaid
 flowchart LR
-    A[Browser UI<br/>HTML / CSS / JS + Chart.js] -->|fetch JSON / GET /{code}| B[FastAPI Backend<br/>Validation · Rate Limit · QR]
-    B -->|SQLite + Indexes| C[(snaplink.db<br/>links & clicks tables)]
-    B -->|302 Redirect| D[Destination URL]
+    A["Browser UI<br/>HTML / CSS / JS + Chart.js"] -->|"REST JSON / short code"| B["FastAPI Backend<br/>Validation · Rate Limit · QR"]
+    B -->|"SQLite + Indexes"| C[("snaplink.db<br/>links and clicks tables")]
+    B -->|"HTTP 302 Redirect"| D["Destination URL"]
 ```
 
 ## API Endpoints
